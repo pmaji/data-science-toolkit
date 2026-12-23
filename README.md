@@ -10,7 +10,9 @@
 > - **EDA in R:** campaign goals in euros are labelled as US dollars.
 > - **Prophet:** in a re-check with similar price data, the forecast did worse than simply repeating the last known price.
 >
-> The logistic regression and KS test documents also download and run code with certificate checks turned off. Please do not run them as they are. The conference folders list outdated packages with known security vulnerabilities.
+> The logistic regression and KS test documents also download and run code with certificate checks turned off. Please do not run them as they are. One conference folder lists outdated packages with known security vulnerabilities.
+>
+> Copied sections with unclear licensing have been removed; see the [conference notes](conferences/README.md) for links to the originals. Third-party material that remains, including the datasets used in the tutorials, belongs to its original authors and stays under their terms.
 >
 > Thank you to everyone who starred, forked, and contributed.
 
@@ -40,12 +42,11 @@ Note: GitHub often has trouble rendering larger .ipynb files in particular. If y
     4. [KNN -- R](https://github.com/pmaji/data-science-toolkit/tree/master/classification/knn)
 5. Regression
     1. [Linear Regression -- Python](https://github.com/pmaji/data-science-toolkit/blob/master/regression/linear_regression.ipynb)
-6. Reinforcement Learning 
-7. Time Series 
+6. Time Series 
     1. [Time Series Forecasting with Facebook's Prophet Package -- Python](https://github.com/pmaji/data-science-toolkit/blob/master/time-series/forecasting_with_prophet.ipynb)
-8. Notes and Material from Data Science Conferences
+7. Notes and Material from Data Science Conferences
     1. [PyData 2018 DC Conference (Notes and Tutorial Code) -- Python](https://github.com/pmaji/data-science-toolkit/blob/master/conferences/py_data_dc_2018/pydata_conference_notes.ipynb)
     2. [Max Khun / RStudio Supervised Learning 2019 DC Conference -- R](https://github.com/pmaji/data-science-toolkit/tree/master/conferences/rstudio_supervised_learning_dc_2019)
     3. [PyCon 2019 Conference (Notes and Session Code) -- Python](https://github.com/pmaji/data-science-toolkit/tree/master/conferences/pycon_2019)
-9. Utilities
+8. Utilities
     1. [HTML File Appender (Using Beautiful Soup) -- Python](https://github.com/pmaji/data-science-toolkit/blob/master/utilities/html_file_appender_bs4.ipynb)

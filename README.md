@@ -25,9 +25,7 @@ Note: GitHub often has trouble rendering larger .ipynb files in particular. If y
 5. Regression
     1. [Linear Regression -- Python](https://github.com/pmaji/data-science-toolkit/blob/master/regression/linear_regression.ipynb)
 6. Reinforcement Learning 
-7. Text Mining and Natural Language Processing (NLP)
-    1. [Basic Texting Mining and NLP -- R](https://github.com/pmaji/data-science-toolkit/blob/master/text-mining-and-nlp/nlp_and_text_mining.md)
-8. Time Series 
+7. Time Series 
     1. [Time Series Forecasting with Facebook's Prophet Package -- Python](https://github.com/pmaji/data-science-toolkit/blob/master/time-series/forecasting_with_prophet.ipynb)
 8. Notes and Material from Data Science Conferences
     1. [PyData 2018 DC Conference (Notes and Tutorial Code) -- Python](https://github.com/pmaji/data-science-toolkit/blob/master/conferences/py_data_dc_2018/pydata_conference_notes.ipynb)

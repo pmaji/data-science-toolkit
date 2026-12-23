@@ -1,8 +1,26 @@
+> [!WARNING]
+> **This repository is archived and no longer maintained.** It is kept for reference only.
+>
+> Most of it dates from 2018 and 2019, and many documents do not run on current package versions. Several also contain mistakes, so please check any method before reusing it:
+>
+> - **KS test:** the `alternative` argument is misspelled in one function and silently ignored, and the Theater example is no longer significant when the dataset's `usd_pledged_real` column is used.
+> - **Logistic regression:** cutoffs are chosen on the test data, and the final confusion matrix scores a different model from the one named.
+> - **Tree models:** probability cutoffs are applied to class labels, so they have no effect.
+> - **Python basics:** the "clumsiness" step in the random walk never runs, so the published probability is too high.
+> - **EDA in R:** campaign goals in euros are labelled as US dollars.
+> - **Prophet:** in a re-check with similar price data, the forecast did worse than simply repeating the last known price.
+>
+> The logistic regression and KS test documents also download and run code with certificate checks turned off. Please do not run them as they are. One conference folder lists outdated packages with known security vulnerabilities.
+>
+> Copied sections with unclear licensing have been removed; see the [conference notes](conferences/README.md) for links to the originals. Third-party material that remains, including the datasets used in the tutorials, belongs to its original authors and stays under their terms.
+>
+> Thank you to everyone who starred, forked, and contributed.
+
 ## Introduction
 
-Welcome! The purpose of this repository is to serve as stockpile of statistical methods, modeling techniques, and data science tools. The content itself includes everything from educational vignettes on specific topics, to tailored functions and modeling pipelines built to enhance and optimize analyses, to notes and code from various data science conferences, to general data science utilities. This will remain a work in progress, and I welcome all contributions and constructive criticism. If you have a suggestion or request, please [use the "Issues" tab](https://github.com/pmaji/data-science-toolkit/issues) and I will endeavor to respond expeditiously! 
+Welcome! The purpose of this repository is to serve as stockpile of statistical methods, modeling techniques, and data science tools. The content itself includes everything from educational vignettes on specific topics, to tailored functions and modeling pipelines built to enhance and optimize analyses, to notes and code from various data science conferences, to general data science utilities.
 
-Note: GitHub often has trouble rendering larger .ipynb files in particular. If you find that you are unable to view one of the jupyter notebooks linked below, I recommend copy and pasting the result into [jupyter's nbviewer](https://nbviewer.jupyter.org/), which will take you to a viewable link like [this one here for my "Visualization with Plotly" notebook](https://nbviewer.jupyter.org/github/pmaji/data-science-toolkit/blob/master/eda-and-visualization/viz_with_plotly.ipynb?flush_cache=true). Note that if you want to ensure that you are viewing the most up-to-date version of the notebook with nbviewer, you should add `?flush_cache=true` to the end of the generated URL [as is described here](https://stackoverflow.com/questions/29034001/i-updated-my-ipython-notebook-gist-but-why-didnt-nbviewer-update); otherwise, your link risks being slightly out-of-date.
+Note: GitHub often has trouble rendering larger .ipynb files in particular. If you find that you are unable to view one of the jupyter notebooks linked below, I recommend copy and pasting the result into [jupyter's nbviewer](https://nbviewer.jupyter.org/). Note that if you want to ensure that you are viewing the most up-to-date version of the notebook with nbviewer, you should add `?flush_cache=true` to the end of the generated URL [as is described here](https://stackoverflow.com/questions/29034001/i-updated-my-ipython-notebook-gist-but-why-didnt-nbviewer-update); otherwise, your link risks being slightly out-of-date.
 
 ## Table of Contents
 
@@ -24,17 +42,11 @@ Note: GitHub often has trouble rendering larger .ipynb files in particular. If y
     4. [KNN -- R](https://github.com/pmaji/data-science-toolkit/tree/master/classification/knn)
 5. Regression
     1. [Linear Regression -- Python](https://github.com/pmaji/data-science-toolkit/blob/master/regression/linear_regression.ipynb)
-6. Reinforcement Learning 
-7. Time Series 
+6. Time Series 
     1. [Time Series Forecasting with Facebook's Prophet Package -- Python](https://github.com/pmaji/data-science-toolkit/blob/master/time-series/forecasting_with_prophet.ipynb)
-8. Notes and Material from Data Science Conferences
+7. Notes and Material from Data Science Conferences
     1. [PyData 2018 DC Conference (Notes and Tutorial Code) -- Python](https://github.com/pmaji/data-science-toolkit/blob/master/conferences/py_data_dc_2018/pydata_conference_notes.ipynb)
     2. [Max Khun / RStudio Supervised Learning 2019 DC Conference -- R](https://github.com/pmaji/data-science-toolkit/tree/master/conferences/rstudio_supervised_learning_dc_2019)
     3. [PyCon 2019 Conference (Notes and Session Code) -- Python](https://github.com/pmaji/data-science-toolkit/tree/master/conferences/pycon_2019)
-9. Utilities
-    1. [HTML File Appender (Using Beautiful Soup) -- Python](https://github.com/pmaji/data-science-toolkit/blob/master/utilities/html_file_appender_bs4.ipynb) 
-
-## Contribution Info
-
-All are welcome and encouraged to contribute to this repository. My only request is that you include a detailed description of your contribution, that your code be thoroughly-commented, and that you test your contribution locally with the most recent version of the master branch integrated prior to submitting the PR.
-
+8. Utilities
+    1. [HTML File Appender (Using Beautiful Soup) -- Python](https://github.com/pmaji/data-science-toolkit/blob/master/utilities/html_file_appender_bs4.ipynb)
